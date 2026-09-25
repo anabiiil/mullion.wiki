@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/anabiiil/mullion/v2.0.0/docs/assets/brand/mullion-logo.svg" alt="Mullion" width="260">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anabiiil/mullion/v2.0.0/docs/assets/brand/mullion-logo-dark.svg">
+    <img src="https://raw.githubusercontent.com/anabiiil/mullion/v2.0.0/docs/assets/brand/mullion-logo.svg" alt="Mullion" width="260">
+  </picture>
 </p>
 
 <p align="center">
