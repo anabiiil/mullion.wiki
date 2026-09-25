@@ -1,5 +1,3 @@
-# Troubleshooting & FAQ
-
 Start with `mullion doctor`. The rest of this page covers the questions people ask most.
 
 ## Start with doctor

@@ -1,5 +1,3 @@
-# Installation
-
 Homebrew or a one-line script on macOS, Scoop or a single .exe on Windows. Then one command sets up the whole stack.
 
 ## Requirements

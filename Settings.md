@@ -1,5 +1,3 @@
-# Settings
-
 Panel-wide options: the domain suffix, where terminals open, the backup folder, diagnostics, and starting at login.
 
 ![The Settings page: domain suffix, terminal placement and backups](https://raw.githubusercontent.com/anabiiil/mullion/v2.0.0/docs/assets/screenshots/settings.png)

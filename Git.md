@@ -1,5 +1,3 @@
-# Git
-
 Every project page has a Git tab: see what changed, commit, sync with the remote, and handle branches, history, stashes and conflicts.
 
 ![The Git tab: staged, unstaged and untracked changes with a side-by-side diff of CheckoutController.php](https://raw.githubusercontent.com/anabiiil/mullion/v2.0.0/docs/assets/screenshots/project-git.png)

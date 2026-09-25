@@ -1,5 +1,3 @@
-# CLI reference
-
 Every `mullion` command and subcommand, with its usage, flags and examples. This page is generated from the help output of the Mullion 2.0.0 binary. Run `mullion <command> --help` in a terminal for the same text.
 
 ## All commands

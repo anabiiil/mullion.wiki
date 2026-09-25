@@ -1,5 +1,3 @@
-# PHP
-
 Several PHP versions side by side, set globally or per project, with extensions, php.ini settings and Composer.
 
 ![The PHP page: installed versions, Composer, and the extensions card](https://raw.githubusercontent.com/anabiiil/mullion/v2.0.0/docs/assets/screenshots/php.png)

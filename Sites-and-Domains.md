@@ -1,5 +1,3 @@
-# Sites & domains
-
 Link any folder and it gets a domain. HTTPS, subdomain aliases, wildcard DNS and the Sites page are all covered here.
 
 ## Linking a project

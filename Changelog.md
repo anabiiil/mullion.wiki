@@ -1,5 +1,3 @@
-# Changelog
-
 All notable changes to Mullion. Versions follow [semantic versioning](https://semver.org).
 
 ## 2.0.0 — 2026-09-25

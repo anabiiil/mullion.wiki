@@ -1,5 +1,3 @@
-# The project page
-
 Everything about one project in one place: commands, workers, packages, Git, a terminal, domains and settings.
 
 Open a project by clicking its name on the Sites page, with **Manage**, or by going to `#project/<name>` in the panel. The header shows:

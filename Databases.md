@@ -1,5 +1,3 @@
-# Databases
-
 MySQL/MariaDB, PostgreSQL and MongoDB side by side. Each has its own admin tool, and backups are offered before anything destructive.
 
 ![The PostgreSQL tab: server status, superuser password and a list of databases](https://raw.githubusercontent.com/anabiiil/mullion/v2.0.0/docs/assets/screenshots/database-postgres.png)

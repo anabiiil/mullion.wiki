@@ -1,5 +1,3 @@
-# Node
-
 Official Node.js builds with global, per-project and .nvmrc versions, an npm version picker, and diagnostics.
 
 ## Versions

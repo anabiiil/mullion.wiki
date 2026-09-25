@@ -1,5 +1,3 @@
-# Terminal
-
 A real terminal inside the panel, with each project's PHP and Node already on PATH and suggestions as you type.
 
 ![The built-in terminal in dark mode, suggesting artisan migrate commands](https://raw.githubusercontent.com/anabiiil/mullion/v2.0.0/docs/assets/screenshots/terminal-dark.png)

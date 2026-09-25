@@ -1,5 +1,3 @@
-# Building from source
-
 How to build Mullion yourself and where the pieces live, for anyone contributing to the project.
 
 ## Requirements

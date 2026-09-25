@@ -1,5 +1,3 @@
-# Ports & SSL
-
 See every port Mullion uses and who holds it, move ports that clash, and manage the local certificate authority and wildcard DNS.
 
 ![The Ports & SSL page in dark mode: every port with its status and owner](https://raw.githubusercontent.com/anabiiil/mullion/v2.0.0/docs/assets/screenshots/ports-dark.png)

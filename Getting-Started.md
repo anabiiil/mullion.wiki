@@ -1,5 +1,3 @@
-# Getting started
-
 Install Mullion, link your first projects, and open the control panel. This takes about five minutes.
 
 ## What Mullion is
